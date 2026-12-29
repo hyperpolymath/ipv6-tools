@@ -16,7 +16,7 @@ permissions:
   id-token: write
 jobs:
   scorecard:
-    uses: hyperpolymath/standards/.github/workflows/scorecard-reusable.yml@a9a3281d620bdd195369c9a6f0bc1d661910965a
+    uses: metadatastician/standards/.github/workflows/scorecard-reusable.yml@4fb583bb942612809c1db3b050d90b1aec7dff19
     # Job-level permissions REPLACE the workflow-level block for the called
     # reusable, so they must be a superset of what every job inside it asks
     # for. scorecard-reusable >= standards@a423e48a (#788) requests `actions: read`;
