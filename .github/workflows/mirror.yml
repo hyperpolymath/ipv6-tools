@@ -15,6 +15,9 @@ permissions:
 
 jobs:
   mirror:
+    # Switched off on purpose: this job pushes the code to other hosting sites.
+    # To turn it on, remove the next line.
+    if: false
     # Held at 84355587, NOT bumped with the other standards callers (#82):
     # mirror-reusable at a9a3281d verifies each forge's SSH host key against
     # vars.<FORGE>_SSH_FINGERPRINT and has no default for sourcehut, disroot or

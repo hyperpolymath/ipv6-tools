@@ -32,6 +32,7 @@ workflows:
     '.github/workflows/mirror.yml':
         - 'metadatastician/standards@4fb583bb942612809c1db3b050d90b1aec7dff19'
     '.github/workflows/push-email-notify.yml':
+        - 'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413'
         - 'hyperpolymath/smtp-notify-action@v0.5.1'
     '.github/workflows/scorecard.yml':
         - 'metadatastician/standards@4fb583bb942612809c1db3b050d90b1aec7dff19'
@@ -125,6 +126,11 @@ dependencies:
         commit: 'sha1-c1a34884054fabf0e9de81dbf68f4ba7874e85f1'
         owner_id: 6759885
         repo_id: 1275650185
+    'hyperpolymath/smtp-notify-action@e384daf6167a7a7567642d6a62060106244d2413':
+        ref: 'v0.5.1'
+        commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
+        owner_id: 6759885
+        repo_id: 1352485172
     'hyperpolymath/smtp-notify-action@v0.5.1':
         ref: 'v0.5.1'
         commit: 'sha1-e384daf6167a7a7567642d6a62060106244d2413'
